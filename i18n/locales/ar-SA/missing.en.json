@@ -1,0 +1,80 @@
+{
+  "techniques": {
+    "grounding": {
+      "description": "تقنية الواقع تستخدم حواسك الخمس عشان تثبتك في اللحظة الحالية. لما تلاحظ 5 أشياء تشوفها، 4 تلمسها، 3 تسمعها، 2 تشمها، و1 تذوقه، هالشي يكسر دائرة أفكار القلق ويرجع يربطك بالبيئة اللي حولك."
+    },
+    "progressiveMuscleRelaxation": {
+      "description": "القلق دايم يسبب شد جسدي يمكن ما تنتبه له. هالتقنية تعلمك كيف تشد وترخي مجموعات عضلات مختلفة بجسمك بشكل منظم..."
+    }
+  },
+  "exercises": {
+    "guidedBreathing": {
+      "science": { "title": "العلم ورا التنفس الموجه", "description": "..." },
+      "techniquesOverview": { "boxBreathing": { "title": "التنفس المربع (4-4-4-4)", "description": "..." } },
+      "howItWorks": { "title": "كيف يشتغل التنفس الموجه", "description1": "..." },
+      "whenToPractice": { "title": "متى تتمرن", "items": ["..."] },
+      "whatYoullNotice": { "title": "وش بتلاحظ", "items": ["..."] },
+      "tips": { "title": "نصايح لأفضل نتايج", "posture": { "title": "الجلسة", "description": "..." } }
+    },
+    "progressiveMuscleRelaxation": {
+      "completion": { "title": "وصلت لاسترخاء عميق", "description": "..." },
+      "howItWorks": { "title": "وش يصير في جسمك", "description": "..." },
+      "science": { "title": "العلم ورا الاسترخاء العضلي التدريجي", "description": "..." }
+    },
+    "grounding": {
+      "exercise": {
+        "steps": {
+          "see": { "title": "طالع حولك", "subtitle": "دوّر 5 أشياء تشوفها", "items": [{ "text": "..." }] },
+          "touch": { "title": "تحسس اللي حولك", "subtitle": "دوّر 4 أشياء تلمسها أو تحس فيها", "items": [{ "text": "..." }] },
+          "hear": { "title": "اسمع زين", "subtitle": "دوّر 3 أصوات تسمعها", "items": [{ "text": "..." }] },
+          "smell": { "title": "خذ نفس", "subtitle": "دوّر ريحتين تشمها", "items": [{ "text": "..." }] },
+          "taste": { "title": "لاحظ الطعم", "subtitle": "دوّر شي واحد تذوقه", "items": [{ "text": "..." }] }
+        }
+      },
+      "howItWorks": { "title": "كيف تشتغل تقنية الواقع", "neurological": { "title": "التأثير العصبي", "description": "..." } },
+      "science": { "title": "العلم ورا تقنية الواقع", "description": "..." },
+      "whenToPractice": { "title": "متى تتمرن", "items": ["..."] },
+      "whatYoullNotice": { "title": "وش بتلاحظ", "items": ["..."] },
+      "bestResults": { "title": "نصايح لأفضل نتايج", "timing": { "title": "التوقيت", "description": "..." } }
+    },
+    "peacefulVisualization": {
+      "completion": { "title": "اكتمل التصور", "description": "..." },
+      "howItWorks": { "title": "كيف يشتغل التصور الموجه", "description": "..." },
+      "whenToPractice": { "title": "متى تتمرن", "items": ["..."] },
+      "whatYoullNotice": { "title": "وش بتلاحظ", "items": ["..."] },
+      "tips": { "title": "نصايح لتصور أعمق", "preparation": { "title": "التحضير", "description": "..." } },
+      "science": { "title": "العلم ورا التصور الهادئ", "description": "..." },
+      "scenes": {
+        "mountainPeakSunrise": { "guidance": ["..."] },
+        "tranquilForestGrove": { "guidance": ["..."] },
+        "peacefulOceanBeach": { "guidance": ["..."] },
+        "sereneGardenParadise": { "guidance": ["..."] },
+        "starlitMeadowNight": { "guidance": ["..."] }
+      }
+    },
+    "stressReliefBubbles": {
+      "science": { "title": "العلم ورا تخفيف التوتر باللمس", "description": "..." },
+      "howItWorks": { "title": "كيف يشتغل تخفيف التوتر باللمس", "description": "..." },
+      "whenToPractice": { "title": "متى تستخدمه", "items": ["..."] },
+      "whatYoullNotice": { "title": "وش بتلاحظ", "items": ["..."] },
+      "tips": { "title": "نصايح لأفضل نتايج", "mindful": { "title": "الفرقعة بتركيز", "description": "..." } }
+    },
+    "soundTherapy": {
+      "playingState": { "description": "...", "instructions": "..." },
+      "frequencies": [{ "name": "396 هرتز", "description": "..." }],
+      "binauralBeats": [{ "name": "دلتا 2 هرتز", "description": "..." }],
+      "modulation": [{ "name": "لطيف", "description": "..." }],
+      "science": { "title": "العلم ورا العلاج بالصوت", "description": "..." },
+      "howItWorks": { "title": "كيف يشتغل العلاج بالصوت", "description": "..." },
+      "whenToPractice": { "title": "متى تستخدمه", "items": ["..."] },
+      "whatYoullNotice": { "title": "وش بتلاحظ", "items": ["..."] },
+      "tips": { "title": "نصايح لأفضل نتايج", "headphones": { "title": "استخدم سماعات", "description": "..." } }
+    }
+  },
+  "meta": {
+    "guidedBreathing": { "title": "تمرين التنفس الموجه", "description": "..." },
+    "progressiveMuscleRelaxation": { "title": "الاسترخاء العضلي التدريجي", "description": "..." }
+  }
+}
+
+

@@ -1,0 +1,1541 @@
+
+============================================================
+Comparing 'en' (base) with 'ar' (target)
+============================================================
+
+
+­ƒôä exercises.json:
+   ­ƒö┤ Missing: 81 keys
+
+------------------------------------------------------------
+# AI Instructions for Syncing exercises.json
+
+## ­ƒö┤ MISSING KEYS (Must Add)
+Add the following keys to the target locale file:
+
+### Key path: breathing.education
+**English value to translate:**
+```json
+{
+  "whatHappens": {
+    "title": "What happens in your body",
+    "description": "Controlled breathing through the 4:6 pattern which emphasizes a longer exhalation stimulates the vagus nerve, a primary component of the parasympathetic nervous system. Activating this nerve sends signals that help transition the body from a \"fight or flight\" state to a \"rest and repair\" mode.",
+    "benefits": "This shift has several measurable physiological benefits. It can lead to a lower heart rate and reduced blood pressure. The relaxation of blood vessels allows for improved circulation, increasing oxygen flow to the brain. Furthermore, this calming response positively influences digestion and supports the body's immune system.",
+    "practice": "Consciously practicing 4:6 breathing technique is an effective way to manage stress and promote overall well-being."
+  },
+  "inhale": {
+    "title": "4-Second Inhale",
+    "description": "Steady breathing in brings fresh oxygen to your brain and helps you focus."
+  },
+  "exhale": {
+    "title": "6-Second Exhale",
+    "description": "The longer out-breath signals your body to slow down and relax."
+  },
+  "science": {
+    "title": "The Science Behind Breathing",
+    "description": "Research shows that <a href=\"https://pubmed.ncbi.nlm.nih.gov/36480101/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">diaphragmatic breathing</a> lowers cortisol levels and heart rate variability, with studies finding it reduces stress markers by up to 20% in healthy adults. A clinical trial on postoperative patients reported a 15% drop in anxiety scores after using the 4-7-8 method.",
+    "research": {
+      "cortisol": {
+        "title": "Stress Hormone Reduction",
+        "description": "Controlled breathing techniques significantly lower cortisol levels. One review found that <a href=\"https://pubmed.ncbi.nlm.nih.gov/34588511/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">deep breathing practices</a> reduce stress markers by up to 20% in healthy adults, with effects visible within a single session."
+      },
+      "anxiety": {
+        "title": "Clinical Anxiety Relief",
+        "description": "Meta-analyses confirm that breathwork cuts mental health symptoms, including anxiety, by an average effect size of 0.32 across 12 randomized trials. Researchers observed that practices emphasizing <a href=\"https://pubmed.ncbi.nlm.nih.gov/36624160/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">extended exhales</a>, like cyclic sighing, yield a 25% greater mood improvement than mindfulness alone."
+      },
+      "vagal": {
+        "title": "Vagal Tone Enhancement",
+        "description": "An experiment with older adults noted improved vagal tone and a 10% decrease in state anxiety following a single session of deep, slow breathing. In clinical settings, <a href=\"https://pubmed.ncbi.nlm.nih.gov/36630953/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">deep breathing</a> has decreased physiological arousal in stress-prone groups, with effects lasting up to 12 weeks of regular use."
+      }
+    }
+  },
+  "whenToPractice": {
+    "title": "When to practice",
+    "items": {
+      "0": "When you feel overwhelmed or stressed",
+      "1": "Before important conversations or decisions",
+      "2": "During anxiety or panic episodes",
+      "3": "After stressful events to reset your nervous system"
+    }
+  },
+  "whatYoullNotice": {
+    "title": "What you'll notice",
+    "items": {
+      "0": "Immediate calming effect within the first minute",
+      "1": "Clearer thinking and improved decision-making",
+      "2": "Slower heart rate and reduced muscle tension",
+      "3": "Better stress resilience with regular practice"
+    }
+  },
+  "bestResults": {
+    "title": "Tips for best results",
+    "posture": {
+      "title": "Posture",
+      "description": "Sit or stand straight to allow full lung expansion. Shoulders relaxed, not hunched."
+    },
+    "environment": {
+      "title": "Environment",
+      "description": "Find a quiet space where you won't be interrupted. Comfortable temperature helps focus."
+    },
+    "consistency": {
+      "title": "Consistency",
+      "description": "Practice the same technique for a week before switching. Building familiarity improves effectiveness."
+    }
+  }
+}
+```
+
+### Key path: grounding.exercise.benefits.stability
+**English value to translate:**
+```json
+{
+  "title": "Stability",
+  "description": "You're connected and grounded"
+}
+```
+
+### Key path: grounding.exercise.benefits.clarity
+**English value to translate:**
+```json
+{
+  "title": "Clarity",
+  "description": "Racing thoughts have slowed"
+}
+```
+
+### Key path: grounding.exercise.benefits.presence
+**English value to translate:**
+```json
+{
+  "title": "Presence",
+  "description": "You're here in this moment"
+}
+```
+
+### Key path: grounding.exercise.steps
+**English value to translate:**
+```json
+{
+  "see": {
+    "title": "Look around you",
+    "subtitle": "Find 5 things you can see",
+    "items": {
+      "0": {
+        "text": "Something with a interesting color or pattern",
+        "guidance": "Look for textures, reflections, or color combinations that catch your eye"
+      },
+      "1": {
+        "text": "An object with smooth texture",
+        "guidance": "Notice how light hits the surface - is it glossy, matte, or somewhere in between?"
+      },
+      "2": {
+        "text": "Something that's moving or has shadows",
+        "guidance": "Watch how movement creates changing patterns of light and shadow"
+      },
+      "3": {
+        "text": "A detail you hadn't noticed before",
+        "guidance": "Look closer at familiar objects - what small details have you missed?"
+      },
+      "4": {
+        "text": "Something that brings you comfort",
+        "guidance": "Focus on why this object feels comforting - its colors, shape, or memories it holds"
+      }
+    }
+  },
+  "touch": {
+    "title": "Feel around you",
+    "subtitle": "Find 4 things you can touch or feel",
+    "items": {
+      "0": {
+        "text": "The temperature of the air on your skin",
+        "guidance": "Notice if it's warm, cool, or neutral - how does it feel on different parts of your body?"
+      },
+      "1": {
+        "text": "The texture of your clothes",
+        "guidance": "Feel the fabric between your fingers - is it soft, rough, smooth, or textured?"
+      },
+      "2": {
+        "text": "The surface you're sitting or standing on",
+        "guidance": "Press into it slightly - is it firm, soft, warm, or cool against your body?"
+      },
+      "3": {
+        "text": "Something smooth or rough near you",
+        "guidance": "Run your fingers along the surface - notice the contrast in textures"
+      }
+    }
+  },
+  "hear": {
+    "title": "Listen carefully",
+    "subtitle": "Find 3 things you can hear",
+    "items": {
+      "0": {
+        "text": "Your own breathing or heartbeat",
+        "guidance": "Close your eyes and focus inward - can you hear your breath or pulse?"
+      },
+      "1": {
+        "text": "Sounds from outside (traffic, nature, people)",
+        "guidance": "Listen beyond the room - what distant sounds can you identify?"
+      },
+      "2": {
+        "text": "Subtle sounds you usually ignore",
+        "guidance": "Notice quiet sounds like humming electronics, air movement, or settling noises"
+      }
+    }
+  },
+  "smell": {
+    "title": "Take a breath",
+    "subtitle": "Find 2 things you can smell",
+    "items": {
+      "0": {
+        "text": "The air in this room",
+        "guidance": "Take a slow, deep breath - is it fresh, stale, scented, or neutral?"
+      },
+      "1": {
+        "text": "Something pleasant or familiar",
+        "guidance": "Look for subtle scents - coffee, soap, fabric softener, or natural smells"
+      }
+    }
+  },
+  "taste": {
+    "title": "Notice the taste",
+    "subtitle": "Find 1 thing you can taste",
+    "items": {
+      "0": {
+        "text": "The current taste in your mouth",
+        "guidance": "Run your tongue around your mouth - sweet, salty, minty, or just the taste of saliva?"
+      }
+    }
+  }
+}
+```
+
+### Key path: grounding.howItWorks
+**English value to translate:**
+```json
+{
+  "title": "How Grounding Works",
+  "neurological": {
+    "title": "Neurological Impact",
+    "description": "The 5-4-3-2-1 technique redirects attention from internal anxious thoughts to external sensory experiences. This engages your prefrontal cortex while calming the amygdalaÔÇöyour brain's alarm system.",
+    "awareness": "When you systematically use your five senses, it activates present-moment awareness and breaks the cycle of anxious thinking patterns."
+  },
+  "stability": {
+    "title": "Immediate Stability",
+    "description": "The structured sequence (5 things to see, 4 to touch, etc.) gives your mind a concrete focus during chaotic mental states, preventing further spiraling into anxiety.",
+    "grounding": "This technique provides immediate grounding by connecting you with your physical environment and current reality."
+  }
+}
+```
+
+### Key path: grounding.science
+**English value to translate:**
+```json
+{
+  "title": "The Science Behind Grounding",
+  "description": "This sensory method appears in <a href=\"https://www.sciencedirect.com/org/science/article/pii/S2561326X25002082\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">interventions for distress tolerance</a>, where it interrupts rumination and lowers acute discomfort in teens with mood issues. In disaster recovery programs, participants practicing the technique showed a 12% reduction in post-traumatic stress symptoms over four sessions.",
+  "research": {
+    "regulation": {
+      "title": "Self-Regulation Improvement",
+      "description": "Studies on similar grounding tools report improved self-regulation, with one tool validation finding <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7982724/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">85% inter-rater reliability</a> in assessing reduced dissociation. Combined with emotion regulation training, it contributes to an 18% drop in impulse control problems among adolescents."
+    },
+    "anxiety": {
+      "title": "Anxiety Reduction",
+      "description": "Nature-based versions enhance present-moment awareness, correlating with a <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10498981/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">10-15% decrease in generalized anxiety</a> in lifestyle medicine contexts. In disaster recovery programs, participants showed a 12% reduction in post-traumatic stress symptoms over four sessions."
+    },
+    "stability": {
+      "title": "Emotional Stability",
+      "description": "For autistic individuals, grounding aids in managing overstimulation, as noted in <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11134985/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">self-compassion programs</a> where users reported better emotional stability. Combined with emotion regulation training, it contributes to an 18% drop in impulse control problems among adolescents."
+    }
+  }
+}
+```
+
+### Key path: grounding.whenToPractice
+**English value to translate:**
+```json
+{
+  "title": "When to practice",
+  "items": {
+    "0": "During panic attacks or overwhelming anxiety",
+    "1": "When racing thoughts won't stop",
+    "2": "Feeling disconnected from reality",
+    "3": "When situations feel overwhelming"
+  }
+}
+```
+
+### Key path: grounding.whatYoullNotice
+**English value to translate:**
+```json
+{
+  "title": "What you'll notice",
+  "items": {
+    "0": "Immediate calming effect within the first minute",
+    "1": "Clearer thinking and improved decision-making",
+    "2": "Enhanced present-moment awareness",
+    "3": "Better stress resilience with regular practice"
+  }
+}
+```
+
+### Key path: grounding.bestResults
+**English value to translate:**
+```json
+{
+  "title": "Tips for best results",
+  "timing": {
+    "title": "Timing",
+    "description": "Don't rush through the steps. Spend time really observing each sense."
+  },
+  "detail": {
+    "title": "Detail",
+    "description": "Notice details like colors, textures, temperatures, and specific sounds."
+  },
+  "practice": {
+    "title": "Practice",
+    "description": "Use this technique even when calm to build familiarity for anxious moments."
+  }
+}
+```
+
+### Key path: guidedBreathing.science
+**English value to translate:**
+```json
+{
+  "title": "The Science Behind Guided Breathing",
+  "description": "Guided sessions in <a href=\"https://pubmed.ncbi.nlm.nih.gov/38132030/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">virtual environments</a> reduced treatment-related anxiety by 22% in patients facing invasive procedures. Device-guided breathing lowered test anxiety scores by an average of 14 points on the State-Trait Anxiety Inventory in students.",
+  "research": {
+    "effectiveness": {
+      "title": "Enhanced Effectiveness",
+      "description": "Randomized trials show guided methods outperform unguided ones, with a <a href=\"https://pubmed.ncbi.nlm.nih.gov/38137060/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">0.45 effect size</a> on mood enhancement when sessions exceed five minutes. A feasibility study on COPD patients found twice-daily guided practice cut dyspnea and anxiety by 20% over eight weeks."
+    },
+    "clinical": {
+      "title": "Clinical Applications",
+      "description": "In older adults, <a href=\"https://pubmed.ncbi.nlm.nih.gov/39652863/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">video-delivered relaxation breathing</a> decreased symptom severity by 18% compared to psychoeducation alone. Device-guided breathing lowered test anxiety scores by an average of 14 points in pilot studies with students."
+    },
+    "longterm": {
+      "title": "Long-term Benefits",
+      "description": "Longer-term effects include a <a href=\"https://pubmed.ncbi.nlm.nih.gov/38636139/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">15% improvement in quality of life</a> for epilepsy patients after 20-minute mindful breathing sessions. A feasibility study on COPD patients found twice-daily guided practice cut dyspnea and anxiety by 20% over eight weeks."
+    }
+  }
+}
+```
+
+### Key path: guidedBreathing.techniquesOverview
+**English value to translate:**
+```json
+{
+  "boxBreathing": {
+    "title": "Box Breathing (4-4-4-4)",
+    "description": "Equal timing for all phases creates mental clarity and focus. Used by Navy SEALs and emergency responders to maintain calm under pressure. The symmetrical pattern helps regulate your nervous system and improve concentration.",
+    "bestFor": "Best for: Focus, concentration, stress management"
+  },
+  "calming": {
+    "title": "4-7-8 Calming",
+    "description": "Extended hold allows oxygen to fully saturate your blood, while the long exhale activates your parasympathetic nervous system. This technique is particularly effective for reducing anxiety and preparing for sleep.",
+    "bestFor": "Best for: Anxiety relief, sleep preparation, deep relaxation"
+  },
+  "energizing": {
+    "title": "4-4-6 Energizing",
+    "description": "Balanced pattern that increases oxygen flow while maintaining control. The moderate exhale helps clear mental fog and boost alertness without causing hyperventilation.",
+    "bestFor": "Best for: Mental clarity, energy boost, midday reset"
+  },
+  "quickReset": {
+    "title": "3-3-3 Quick Reset",
+    "description": "Faster rhythm for immediate stress relief when you only have a minute or two. Perfect for moments of acute anxiety or when you need quick emotional regulation.",
+    "bestFor": "Best for: Quick stress relief, emergency calm, busy schedules"
+  }
+}
+```
+
+### Key path: guidedBreathing.howItWorks
+**English value to translate:**
+```json
+{
+  "title": "How guided breathing works",
+  "description1": "Structured breathing patterns give your mind something specific to focus on, interrupting anxious thoughts. The timing cues help regulate your autonomic nervous system - the part that controls stress responses automatically.",
+  "description2": "Each technique targets different aspects of relaxation. Longer exhales activate your body's \"rest and digest\" mode, while controlled holds optimize oxygen exchange and build mental resilience.",
+  "focusedAttention": {
+    "title": "Focused Attention",
+    "description": "Counting and timing keeps your mind occupied and present"
+  },
+  "nervousSystem": {
+    "title": "Nervous System",
+    "description": "Different patterns activate different relaxation responses"
+  },
+  "skillBuilding": {
+    "title": "Skill Building",
+    "description": "Regular practice improves your natural stress resilience"
+  }
+}
+```
+
+### Key path: guidedBreathing.whenToPractice
+**English value to translate:**
+```json
+{
+  "title": "When to practice",
+  "items": {
+    "0": "Start your day with energizing 4-4-6 breathing",
+    "1": "Use box breathing before important meetings or presentations",
+    "2": "Quick reset breathing during stressful moments",
+    "3": "4-7-8 technique 30 minutes before bedtime"
+  }
+}
+```
+
+### Key path: guidedBreathing.whatYoullNotice
+**English value to translate:**
+```json
+{
+  "title": "What you'll notice",
+  "items": {
+    "0": "Immediate calming effect within the first minute",
+    "1": "Clearer thinking and improved decision-making",
+    "2": "Slower heart rate and reduced muscle tension",
+    "3": "Better stress resilience with regular practice"
+  }
+}
+```
+
+### Key path: guidedBreathing.tips
+**English value to translate:**
+```json
+{
+  "title": "Tips for best results",
+  "posture": {
+    "title": "Posture",
+    "description": "Sit or stand straight to allow full lung expansion. Shoulders relaxed, not hunched."
+  },
+  "environment": {
+    "title": "Environment",
+    "description": "Find a quiet space where you won't be interrupted. Comfortable temperature helps focus."
+  },
+  "consistency": {
+    "title": "Consistency",
+    "description": "Practice the same technique for a week before switching. Building familiarity improves effectiveness."
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.completion
+**English value to translate:**
+```json
+{
+  "title": "Deep Relaxation Achieved",
+  "description": "You've systematically released tension throughout your entire body. Notice how different your muscles feel compared to when you started.",
+  "benefits": {
+    "tensionReleased": "Tension released",
+    "bodyRelaxed": "Body relaxed"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.howItWorks
+**English value to translate:**
+```json
+{
+  "title": "What happens in your body",
+  "description": "Progressive Muscle Relaxation (PMR) works by teaching your body to recognize the difference between tension and relaxation. When you deliberately tense a muscle group for 5 seconds and then release it, you activate the relaxation response, which is the opposite of the stress response that contributes to anxiety and physical tension.",
+  "physiology": "This technique leverages a natural physiological principle: after a muscle contracts intensely, it automatically relaxes more deeply than it would at rest. This rebound effect helps achieve a state of relaxation that's deeper than what you can typically reach through willpower alone. The systematic progression through different muscle groups ensures your entire body benefits from this relaxation response.",
+  "awareness": "PMR also helps break the cycle of chronic muscle tension that often accompanies anxiety disorders. Many people hold tension in their shoulders, jaw, or stomach without realizing it. By systematically working through each muscle group, you develop greater body awareness and learn to release tension before it builds up.",
+  "tension": {
+    "title": "5-Second Tension",
+    "description": "Deliberately contracting muscles activates awareness and prepares for deep release."
+  },
+  "release": {
+    "title": "15-Second Release",
+    "description": "Extended relaxation allows muscles to reach deeper rest than normal baseline."
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.whenToPractice
+**English value to translate:**
+```json
+{
+  "title": "When to practice",
+  "items": {
+    "0": "Before bedtime for better sleep quality",
+    "1": "When feeling physically tense or tight",
+    "2": "After stressful days to release accumulated tension",
+    "3": "As part of daily relaxation routine"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.whatYoullNotice
+**English value to translate:**
+```json
+{
+  "title": "What you'll notice",
+  "items": {
+    "0": "Physical tension melts away muscle by muscle",
+    "1": "Mental chatter quiets as body deeply relaxes",
+    "2": "Body feels heavy, warm, and completely at ease",
+    "3": "Deep relaxation that improves sleep quality"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.bestResults
+**English value to translate:**
+```json
+{
+  "title": "Tips for best results",
+  "environment": {
+    "title": "Environment",
+    "description": "Find a quiet, comfortable place where you won't be interrupted. Comfortable temperature helps focus."
+  },
+  "tension": {
+    "title": "Tension Level",
+    "description": "Tense muscles firmly but avoid pain. Focus on the contrast between tension and relaxation."
+  },
+  "consistency": {
+    "title": "Consistency",
+    "description": "Regular practice improves your ability to recognize and release muscle tension quickly."
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.science
+**English value to translate:**
+```json
+{
+  "title": "The Science Behind Progressive Muscle Relaxation",
+  "description": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/38322293/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">Meta-analyses</a> indicate this technique reduces anxiety with a pooled effect size of 0.51 across 15 trials in adults. In COVID-19 patients, four weeks of practice improved sleep quality and lowered anxiety by 25%.",
+  "research": {
+    "anxiety": {
+      "title": "Anxiety & Depression Relief",
+      "description": "Adolescents experienced a <a href=\"https://pubmed.ncbi.nlm.nih.gov/38905787/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">20% drop in depression and stress levels</a> after regular sessions. Combined with other methods, it achieves a 30% greater reduction in symptoms than standalone interventions."
+    },
+    "medical": {
+      "title": "Medical Applications",
+      "description": "Cancer patients saw enhanced outcomes, with one review noting a <a href=\"https://pubmed.ncbi.nlm.nih.gov/38281450/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">0.62 effect on fatigue and emotional distress</a>. In COVID-19 patients, four weeks of practice improved sleep quality and lowered anxiety by 25%."
+    },
+    "longterm": {
+      "title": "Long-term Effectiveness",
+      "description": "Systematic reviews confirm its role in lowering trait anxiety, with <a href=\"https://pubmed.ncbi.nlm.nih.gov/2693491/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">effects comparable to biofeedback</a> in long-term use. Meta-analyses indicate consistent anxiety reduction with a pooled effect size of 0.51 across 15 trials in adults."
+    }
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.rightUpperArm
+**English value to translate:**
+```json
+{
+  "name": "Right Upper Arm",
+  "shortName": "R Bicep",
+  "tensionCue": {
+    "0": "Bend elbow",
+    "1": "Flex bicep hard",
+    "2": "Press forearm against upper arm",
+    "3": "Feel the muscle bulge"
+  },
+  "relaxationCue": {
+    "0": "Lower your arm to your side",
+    "1": "Let the muscle go soft",
+    "2": "Feel the relief and heaviness"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.leftUpperArm
+**English value to translate:**
+```json
+{
+  "name": "Left Upper Arm",
+  "shortName": "L Bicep",
+  "tensionCue": {
+    "0": "Bend elbow",
+    "1": "Flex bicep hard",
+    "2": "Press forearm against upper arm",
+    "3": "Feel the strength"
+  },
+  "relaxationCue": {
+    "0": "Lower your arm to your side",
+    "1": "Let tension drain away",
+    "2": "Feel the heaviness"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.forehead
+**English value to translate:**
+```json
+{
+  "name": "Forehead & Scalp",
+  "shortName": "Forehead",
+  "tensionCue": {
+    "0": "Raise eyebrows high",
+    "1": "Wrinkle forehead",
+    "2": "Feel the tension across your scalp"
+  },
+  "relaxationCue": {
+    "0": "Let eyebrows drop naturally",
+    "1": "Smooth out forehead",
+    "2": "Feel skin completely relax"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.eyesNose
+**English value to translate:**
+```json
+{
+  "name": "Eyes & Nose",
+  "shortName": "Face",
+  "tensionCue": {
+    "0": "Squeeze eyes tight",
+    "1": "Scrunch nose up",
+    "2": "Make your whole face scrunch together"
+  },
+  "relaxationCue": {
+    "0": "Let face go soft",
+    "1": "Eyes gently closed",
+    "2": "Nose and cheeks smooth and relaxed"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.mouthJaw
+**English value to translate:**
+```json
+{
+  "name": "Mouth & Jaw",
+  "shortName": "Jaw",
+  "tensionCue": {
+    "0": "Bite down hard",
+    "1": "Clench teeth",
+    "2": "Feel jaw muscles working"
+  },
+  "relaxationCue": {
+    "0": "Let jaw drop slightly open",
+    "1": "Lips barely touching",
+    "2": "Tongue resting softly"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.neckThroat
+**English value to translate:**
+```json
+{
+  "name": "Neck & Throat",
+  "shortName": "Neck",
+  "tensionCue": {
+    "0": "Chin down to chest",
+    "1": "Push head back",
+    "2": "Create tension from both directions"
+  },
+  "relaxationCue": {
+    "0": "Let head find natural position",
+    "1": "Neck long and loose",
+    "2": "Throat open"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.shoulders
+**English value to translate:**
+```json
+{
+  "name": "Shoulders",
+  "shortName": "Shoulders",
+  "tensionCue": {
+    "0": "Pull shoulders up high",
+    "1": "Try to touch your ears",
+    "2": "Feel the squeeze in upper back"
+  },
+  "relaxationCue": {
+    "0": "Let shoulders drop naturally",
+    "1": "Feel them sink lower",
+    "2": "Heavy and loose"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.upperBackChest
+**English value to translate:**
+```json
+{
+  "name": "Upper Back & Chest",
+  "shortName": "Upper Back",
+  "tensionCue": {
+    "0": "Squeeze shoulder blades together",
+    "1": "Arch back",
+    "2": "Expand chest with deep breath"
+  },
+  "relaxationCue": {
+    "0": "Let back settle naturally",
+    "1": "Shoulder blades apart",
+    "2": "Chest soft and open"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.abdomen
+**English value to translate:**
+```json
+{
+  "name": "Abdomen",
+  "shortName": "Stomach",
+  "tensionCue": {
+    "0": "Tighten abs hard",
+    "1": "Pull belly button in",
+    "2": "Make stomach like a rock"
+  },
+  "relaxationCue": {
+    "0": "Let stomach go soft",
+    "1": "Breathe into belly",
+    "2": "Feel it rise and fall naturally"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.lowerBack
+**English value to translate:**
+```json
+{
+  "name": "Lower Back",
+  "shortName": "L Back",
+  "tensionCue": {
+    "0": "Arch lower back gently",
+    "1": "Push stomach out",
+    "2": "Feel the curve in spine"
+  },
+  "relaxationCue": {
+    "0": "Let back settle to natural curve",
+    "1": "Supported and comfortable",
+    "2": "Tension melting"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.hipsButtocks
+**English value to translate:**
+```json
+{
+  "name": "Hips & Buttocks",
+  "shortName": "Glutes",
+  "tensionCue": {
+    "0": "Squeeze buttocks together hard",
+    "1": "Clench muscles tight",
+    "2": "Feel tension in hips"
+  },
+  "relaxationCue": {
+    "0": "Let buttocks go soft",
+    "1": "Feel them spread naturally",
+    "2": "Heavy and relaxed"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.rightThigh
+**English value to translate:**
+```json
+{
+  "name": "Right Thigh",
+  "shortName": "R Thigh",
+  "tensionCue": {
+    "0": "Straighten right leg",
+    "1": "Flex thigh muscle hard",
+    "2": "Feel it firm and strong"
+  },
+  "relaxationCue": {
+    "0": "Let leg rest naturally",
+    "1": "Thigh muscle soft and loose",
+    "2": "Heavy and comfortable"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.leftThigh
+**English value to translate:**
+```json
+{
+  "name": "Left Thigh",
+  "shortName": "L Thigh",
+  "tensionCue": {
+    "0": "Straighten left leg",
+    "1": "Flex thigh muscle hard",
+    "2": "Feel the strength"
+  },
+  "relaxationCue": {
+    "0": "Let leg rest naturally",
+    "1": "Thigh completely relaxed",
+    "2": "Notice the contrast"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.rightCalfShin
+**English value to translate:**
+```json
+{
+  "name": "Right Calf & Shin",
+  "shortName": "R Calf",
+  "tensionCue": {
+    "0": "Point foot down hard",
+    "1": "Then flex up toward shin",
+    "2": "Feel both sides working"
+  },
+  "relaxationCue": {
+    "0": "Let foot rest naturally",
+    "1": "Calf and shin loose",
+    "2": "Completely soft"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.leftCalfShin
+**English value to translate:**
+```json
+{
+  "name": "Left Calf & Shin",
+  "shortName": "L Calf",
+  "tensionCue": {
+    "0": "Point foot down hard",
+    "1": "Then flex up toward shin",
+    "2": "Feel muscles engage"
+  },
+  "relaxationCue": {
+    "0": "Let foot rest naturally",
+    "1": "All lower leg muscles relaxed and heavy"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.rightFoot
+**English value to translate:**
+```json
+{
+  "name": "Right Foot",
+  "shortName": "R Foot",
+  "tensionCue": {
+    "0": "Curl toes down tight",
+    "1": "Scrunch them up",
+    "2": "Feel tension in foot arch"
+  },
+  "relaxationCue": {
+    "0": "Let toes uncurl naturally",
+    "1": "Foot completely soft",
+    "2": "Warm and relaxed"
+  }
+}
+```
+
+### Key path: progressiveMuscleRelaxation.muscleGroups.leftFoot
+**English value to translate:**
+```json
+{
+  "name": "Left Foot",
+  "shortName": "L Foot",
+  "tensionCue": {
+    "0": "Curl toes down tight",
+    "1": "Scrunch them up",
+    "2": "Feel arch working"
+  },
+  "relaxationCue": {
+    "0": "Let toes spread naturally",
+    "1": "Foot loose and relaxed",
+    "2": "Tension gone"
+  }
+}
+```
+
+### Key path: peacefulVisualization.completion
+**English value to translate:**
+```json
+{
+  "title": "Visualization Complete",
+  "description": "You've successfully journeyed to peaceful places within your mind. This calm state is always accessible to you.",
+  "benefits": {
+    "mindCalmed": "Mind calmed",
+    "stressReduced": "Stress reduced",
+    "innerPeaceAchieved": "Inner peace achieved"
+  }
+}
+```
+
+### Key path: peacefulVisualization.scenes.mountainPeakSunrise.guidance
+**English value to translate:**
+```json
+{
+  "0": "You find yourself standing on a peaceful mountain peak, the world spread out before you like a beautiful painting.",
+  "1": "The sunrise paints the sky in gentle colors - soft pinks, warm oranges, and golden yellows stretching across the horizon.",
+  "2": "Cool, fresh mountain air fills your lungs. Each breath is pure and energizing, washing away any tension or worry.",
+  "3": "Below you, layers of mountains roll into the distance like sleeping giants, covered in a soft morning mist.",
+  "4": "You feel completely safe here, standing on solid ground, connected to the earth beneath your feet.",
+  "5": "The sun's gentle warmth touches your face, filling you with peace and quiet strength.",
+  "6": "This is your peaceful place - you can return here anytime by simply closing your eyes and remembering this moment."
+}
+```
+
+### Key path: peacefulVisualization.scenes.tranquilForestGrove.guidance
+**English value to translate:**
+```json
+{
+  "0": "You're walking into a beautiful forest clearing, where ancient trees create a natural cathedral around you.",
+  "1": "Gentle sunlight filters through the leaves above, creating patterns of light and shadow on the forest floor.",
+  "2": "The air here is filled with the fresh scent of growing things - moss, earth, and the clean smell of leaves.",
+  "3": "Soft moss cushions your steps, and you can hear the peaceful sounds of birds singing and leaves rustling in the gentle breeze.",
+  "4": "You settle beside a smooth tree trunk, feeling completely supported and safe in nature's embrace.",
+  "5": "Every breath brings you deeper peace, as if the forest itself is sharing its ancient calm with you.",
+  "6": "This grove is your sanctuary - a place where you can always find peace and renewal whenever you need it."
+}
+```
+
+### Key path: peacefulVisualization.scenes.peacefulOceanBeach
+**English value to translate:**
+```json
+{
+  "name": "Peaceful Ocean Beach",
+  "description": "Walking barefoot on warm sand beside gentle, rhythmic waves",
+  "soundscape": "Ocean waves",
+  "atmosphere": "Sea breeze",
+  "guidance": {
+    "0": "You're walking barefoot on a beautiful beach, feeling the warm, soft sand between your toes.",
+    "1": "Gentle waves roll onto the shore in a peaceful rhythm, like the earth's own breathing, calm and steady.",
+    "2": "The ocean stretches endlessly before you, its surface sparkling in the sunlight like scattered diamonds.",
+    "3": "A warm, gentle breeze carries the clean scent of salt water and touches your skin with perfect comfort.",
+    "4": "You find the perfect spot to rest, feeling completely at peace with the endless rhythm of the waves.",
+    "5": "Each wave that rolls in takes away any stress or worry, carrying it out to sea where it dissolves completely.",
+    "6": "This beach is your peaceful refuge - the waves will always be here, ready to wash away your cares whenever you return."
+  }
+}
+```
+
+### Key path: peacefulVisualization.scenes.sereneGardenParadise
+**English value to translate:**
+```json
+{
+  "name": "Serene Garden Paradise",
+  "description": "In a beautiful garden filled with colorful flowers and gentle fountains",
+  "soundscape": "Water flowing",
+  "atmosphere": "Flower fragrances",
+  "guidance": {
+    "0": "You enter a magnificent garden where every flower seems to welcome you with vibrant colors and gentle fragrances.",
+    "1": "A small fountain creates the most peaceful sound as clear water flows over smooth stones in the center of the garden.",
+    "2": "Soft petals create a living rainbow around you - deep purples, bright yellows, soft pinks.",
+    "3": "The air is filled with natural perfumes, and everything feels warm and welcoming.",
+    "4": "You find a comfortable place to rest among the flowers, feeling safe and loved by nature.",
+    "5": "This garden grows more beautiful with each breath you take, as if responding to your peaceful presence.",
+    "6": "This is your garden of peace - it will always be in bloom, waiting for you whenever you need beauty and calm."
+  }
+}
+```
+
+### Key path: peacefulVisualization.scenes.starlitMeadowNight
+**English value to translate:**
+```json
+{
+  "name": "Starlit Meadow Night",
+  "description": "Lying in a soft meadow under a blanket of countless stars",
+  "soundscape": "Night sounds",
+  "atmosphere": "Cool night air",
+  "guidance": {
+    "0": "You're lying comfortably in a soft meadow, looking up at a sky filled with sparkling stars.",
+    "1": "The grass beneath you is perfectly soft, like nature's own cushion, supporting your body completely.",
+    "2": "Above you, the Milky Way stretches across the heavens like a river of light, beautiful beyond description.",
+    "3": "The night air is comfortable, with a gentle breeze that carries the sweet scent of night-blooming flowers.",
+    "4": "You feel small in the best possible way - connected to something vast and peaceful that holds you safely.",
+    "5": "Each star seems to shine just for you, sending down light that fills you with wonder and peace.",
+    "6": "This meadow under the stars is your place of infinite calm - you can always look up and find peace in the vastness."
+  }
+}
+```
+
+### Key path: peacefulVisualization.howItWorks
+**English value to translate:**
+```json
+{
+  "title": "How guided visualization works",
+  "description": "Guided visualization leverages your brain's natural ability to create vivid mental experiences that feel real to your nervous system. When you imagine peaceful scenes in detail, your brain activates the same neural pathways as if you were actually experiencing those environments, triggering the relaxation response and reducing stress hormones.",
+  "multisensory": "The multisensory nature of visualization - imagining sights, sounds, smells, and physical sensations - creates a comprehensive calming experience. Regular practice builds neural pathways that make relaxation more accessible, giving you a portable tool for managing anxiety and stress."
+}
+```
+
+### Key path: peacefulVisualization.whenToPractice
+**English value to translate:**
+```json
+{
+  "title": "When to practice",
+  "items": {
+    "0": "Start your morning with peaceful visualization to set a calm tone",
+    "1": "Before stressful events to build confidence and inner peace",
+    "2": "During lunch breaks for mental reset and stress relief",
+    "3": "Before bedtime to unwind and prepare for restful sleep"
+  }
+}
+```
+
+### Key path: peacefulVisualization.whatYoullNotice
+**English value to translate:**
+```json
+{
+  "title": "What you'll notice",
+  "items": {
+    "0": "Mind becomes calm and focused on peaceful imagery",
+    "1": "Heart rate slows as stress melts away",
+    "2": "Breathing becomes deeper and more natural",
+    "3": "Whole body relaxes as you mentally \"visit\" peaceful places"
+  }
+}
+```
+
+### Key path: peacefulVisualization.tips
+**English value to translate:**
+```json
+{
+  "title": "Tips for deeper visualization",
+  "preparation": {
+    "title": "Preparation",
+    "description": "Find a comfortable position where you won't be disturbed. Close your eyes or soften your gaze."
+  },
+  "engagement": {
+    "title": "Engagement",
+    "description": "Engage all five senses - see, hear, feel, smell, taste. The more vivid, the more effective."
+  },
+  "patience": {
+    "title": "Patience",
+    "description": "Don't worry if your mind wanders - gently return to the scene. Allow yourself to be creative."
+  }
+}
+```
+
+### Key path: peacefulVisualization.science
+**English value to translate:**
+```json
+{
+  "title": "The Science Behind Peaceful Visualization",
+  "description": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/39845426/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">Guided imagery</a> lowers perioperative anxiety by 18% in surgical patients, as per a systematic review of 10 studies. Nature-based versions decrease state anxiety by activating relaxation responses, with a 15% reduction in cortisol.",
+  "research": {
+    "effectiveness": {
+      "title": "Clinical Effectiveness",
+      "description": "In group comparisons, visualization <a href=\"https://pubmed.ncbi.nlm.nih.gov/34306146/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">matched deep breathing's 20% relaxation boost</a>. Virtual reality personalization cut anxiety by 22% in pilots, linking to prefrontal cortex changes."
+    },
+    "medical": {
+      "title": "Medical Applications",
+      "description": "For infertile women, sessions reduced <a href=\"https://pubmed.ncbi.nlm.nih.gov/37697567/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">affective stress by 25%</a> over controls. Cancer survivors reported a 20% quality-of-life gain in contemplative programs including visualization."
+    },
+    "physiological": {
+      "title": "Physiological Benefits",
+      "description": "Nature-based versions decrease state anxiety by activating relaxation responses, with a <a href=\"https://pubmed.ncbi.nlm.nih.gov/30333777/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">15% reduction in cortisol</a>. Guided imagery lowers perioperative anxiety by 18% in surgical patients across 10 studies."
+    }
+  }
+}
+```
+
+### Key path: thoughtLabeling.benefits
+**English value to translate:**
+```json
+{
+  "awareness": {
+    "title": "Awareness",
+    "description": "Notice thoughts without being consumed by them"
+  },
+  "balance": {
+    "title": "Balance",
+    "description": "Create healthy distance from anxious thinking"
+  },
+  "clarity": {
+    "title": "Clarity",
+    "description": "Understand patterns in your thinking"
+  }
+}
+```
+
+### Key path: thoughtLabeling.completion
+**English value to translate:**
+```json
+{
+  "title": "Excellent Self-Awareness",
+  "description": "You've successfully labeled {count} thought{plural} in {time}. This practice helps create healthy distance from anxious thinking.",
+  "sessionInsights": "Session Insights",
+  "benefits": {
+    "awarenessIncreased": "Awareness increased",
+    "thoughtsOrganized": "Thoughts organized",
+    "emotionalDistanceCreated": "Emotional distance created"
+  }
+}
+```
+
+### Key path: thoughtLabeling.insights
+**English value to translate:**
+```json
+{
+  "commonPattern": {
+    "title": "Common Pattern Identified",
+    "description": "Most of your thoughts were labeled as \"{labelName}\" - recognizing this pattern is the first step to managing it."
+  },
+  "strongAwareness": {
+    "title": "Strong Self-Awareness",
+    "description": "You've shown excellent ability to observe and categorize your thoughts objectively."
+  }
+}
+```
+
+### Key path: thoughtLabeling.labels.perfectionist
+**English value to translate:**
+```json
+{
+  "name": "Perfectionist",
+  "description": "Setting unrealistically high standards"
+}
+```
+
+### Key path: thoughtLabeling.labels.comparison
+**English value to translate:**
+```json
+{
+  "name": "Comparison",
+  "description": "Measuring yourself against others"
+}
+```
+
+### Key path: thoughtLabeling.labels.rumination
+**English value to translate:**
+```json
+{
+  "name": "Rumination",
+  "description": "Repeatedly thinking about past events"
+}
+```
+
+### Key path: thoughtLabeling.labels.control
+**English value to translate:**
+```json
+{
+  "name": "Control",
+  "description": "Wanting to control uncontrollable situations"
+}
+```
+
+### Key path: thoughtLabeling.labels.rejection
+**English value to translate:**
+```json
+{
+  "name": "Rejection",
+  "description": "Fear of being rejected or abandoned"
+}
+```
+
+### Key path: thoughtLabeling.labels.performance
+**English value to translate:**
+```json
+{
+  "name": "Performance",
+  "description": "Anxiety about how you'll perform"
+}
+```
+
+### Key path: thoughtLabeling.labels.health
+**English value to translate:**
+```json
+{
+  "name": "Health",
+  "description": "Concerns about physical or mental health"
+}
+```
+
+### Key path: thoughtLabeling.labels.social
+**English value to translate:**
+```json
+{
+  "name": "Social",
+  "description": "Worries about social situations or relationships"
+}
+```
+
+### Key path: thoughtLabeling.labels.financial
+**English value to translate:**
+```json
+{
+  "name": "Financial",
+  "description": "Money-related stress and concerns"
+}
+```
+
+### Key path: thoughtLabeling.howItWorks
+**English value to translate:**
+```json
+{
+  "title": "How Thought Labeling Works",
+  "cognitive": {
+    "title": "Cognitive Awareness",
+    "description": "When we're anxious, thoughts can feel overwhelming and all-consuming. Labeling creates psychological distance by helping you observe thoughts as mental events rather than absolute truths.",
+    "therapy": "This technique is rooted in cognitive behavioral therapy (CBT) and mindfulness practices, helping you develop metacognitive awarenessÔÇöthe ability to think about your thinking."
+  },
+  "pattern": {
+    "title": "Pattern Recognition",
+    "description": "By categorizing your thoughts, you begin to notice patterns in your thinking. Do you often engage in catastrophic thinking? Self-doubt? Perfectionism?",
+    "benefits": "Recognizing these patterns is the first step toward developing healthier thought habits and reducing the emotional impact of anxious thinking."
+  }
+}
+```
+
+### Key path: thoughtLabeling.science
+**English value to translate:**
+```json
+{
+  "title": "The Science Behind Thought Labeling",
+  "description": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/17576282/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">Affect labeling</a> diminishes amygdala activity, reducing emotional reactivity by 30% in response to negative stimuli. In mindfulness contexts, it correlates with anterior cingulate activation and a 15% anxiety relief.",
+  "research": {
+    "cognitive": {
+      "title": "Cognitive Benefits",
+      "description": "Cognitive distortions in anxiety disorders, when labeled, show a <a href=\"https://pubmed.ncbi.nlm.nih.gov/37834995/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">20% symptom drop in therapy trials</a>. Exposure therapies incorporating labeling enhance inhibitory learning, improving outcomes by 25%."
+    },
+    "neurological": {
+      "title": "Brain Changes",
+      "description": "Mindfulness programs with labeling induce brain changes, cutting anxiety with a <a href=\"https://pubmed.ncbi.nlm.nih.gov/27429096/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">0.40 effect size</a>. In mindfulness contexts, it correlates with anterior cingulate activation and a 15% anxiety relief."
+    },
+    "clinical": {
+      "title": "Clinical Applications",
+      "description": "Post-TBI patients gained <a href=\"https://pubmed.ncbi.nlm.nih.gov/28060205/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">18% in emotion regulation</a> after training in labeling skills. Exposure therapies incorporating labeling enhance inhibitory learning, improving outcomes by 25%."
+    }
+  }
+}
+```
+
+### Key path: thoughtLabeling.whenToPractice
+**English value to translate:**
+```json
+{
+  "title": "When to practice",
+  "items": {
+    "0": "When your mind is spinning with racing thoughts",
+    "1": "During catastrophic thinking or worst-case scenarios",
+    "2": "When stuck ruminating on past events",
+    "3": "During moments of self-doubt or questioning your worth"
+  }
+}
+```
+
+### Key path: thoughtLabeling.whatYoullNotice
+**English value to translate:**
+```json
+{
+  "title": "What you'll notice",
+  "items": {
+    "0": "Greater distance from overwhelming thoughts",
+    "1": "Recognition of recurring thought patterns",
+    "2": "Reduced emotional reactivity to anxious thoughts",
+    "3": "Improved metacognitive awareness over time"
+  }
+}
+```
+
+### Key path: thoughtLabeling.tips
+**English value to translate:**
+```json
+{
+  "title": "Tips for effective thought labeling",
+  "nonJudgmental": {
+    "title": "Stay Non-Judgmental",
+    "description": "Label thoughts without criticism. There are no \"bad\" thoughtsÔÇöonly thoughts that may not be serving you well."
+  },
+  "observe": {
+    "title": "Observe, Don't Engage",
+    "description": "The goal is to notice and categorize thoughts, not to solve or analyze them deeply in the moment."
+  },
+  "practice": {
+    "title": "Practice Regularly",
+    "description": "Like any skill, thought labeling becomes more effective with practice. Use it daily for best results."
+  }
+}
+```
+
+### Key path: stressReliefBubbles.science
+**English value to translate:**
+```json
+{
+  "title": "The Science Behind Tactile Stress Relief",
+  "description": "Tactile fidget tools like stress balls lower anxiety by 15% in hemodialysis patients after four weeks. Sensory modulation interventions, including popping actions, reduce distress levels by 20% in mental health settings, helping improve self-regulation under stress.",
+  "research": {
+    "sensory": {
+      "title": "Sensory Modulation",
+      "description": "Sensory modulation interventions, including popping actions, reduce distress levels by 20% in mental health settings. Fidget devices improve self-regulation under stress, as shown by stabilized heart rates in lab tasks."
+    },
+    "attention": {
+      "title": "Attention & Focus",
+      "description": "Among ADHD adults, fidgeting aids sustained attention, with a 12% performance boost. Parents of autistic children rate such tools as 25% more helpful for focus than in neurotypical groups."
+    },
+    "motor": {
+      "title": "Motor Control Benefits",
+      "description": "Preliminary data suggest popping fidgets enhance fine motor control short-term by 10%. Tactile fidget tools like stress balls lower anxiety by 15% in hemodialysis patients after four weeks."
+    }
+  }
+}
+```
+
+### Key path: stressReliefBubbles.howItWorks
+**English value to translate:**
+```json
+{
+  "title": "How Tactile Stress Relief Works",
+  "description": "Tactile stimulation through repetitive popping motions provides immediate sensory feedback that helps redirect anxious energy. The satisfying 'pop' sound and physical sensation engage your nervous system in a calming, focused activity."
+}
+```
+
+### Key path: stressReliefBubbles.whenToPractice
+**English value to translate:**
+```json
+{
+  "title": "When to use",
+  "items": {
+    "0": "During anxious moments when you need immediate distraction",
+    "1": "When feeling restless or fidgety",
+    "2": "During phone calls or waiting periods",
+    "3": "As a quick stress reset between tasks"
+  }
+}
+```
+
+### Key path: stressReliefBubbles.whatYoullNotice
+**English value to translate:**
+```json
+{
+  "title": "What you'll notice",
+  "items": {
+    "0": "Immediate satisfying tactile feedback",
+    "1": "Reduced restless energy and fidgeting",
+    "2": "Improved focus during repetitive tasks",
+    "3": "Quick stress relief through mindful popping"
+  }
+}
+```
+
+### Key path: stressReliefBubbles.tips
+**English value to translate:**
+```json
+{
+  "title": "Tips for best results",
+  "mindful": {
+    "title": "Mindful Popping",
+    "description": "Focus on the sensation and sound of each pop rather than rushing through."
+  },
+  "breaks": {
+    "title": "Take Breaks",
+    "description": "Use for short 2-5 minute sessions to avoid overstimulation."
+  },
+  "environment": {
+    "title": "Consider Others",
+    "description": "Be mindful of sound levels in quiet environments or shared spaces."
+  }
+}
+```
+
+### Key path: soundTherapy.playingState
+**English value to translate:**
+```json
+{
+  "description": "Allow the healing vibrations to wash over you. Focus on your breath and let the frequencies guide you into deep relaxation.",
+  "instructions": "Close your eyes and allow the vibrations to penetrate deeply, bringing peace to your mind and body."
+}
+```
+
+### Key path: soundTherapy.frequencies
+**English value to translate:**
+```json
+{
+  "0": {
+    "name": "396Hz",
+    "description": "Liberation from fear and guilt"
+  },
+  "1": {
+    "name": "417Hz",
+    "description": "Facilitating change and transformation"
+  },
+  "2": {
+    "name": "528Hz",
+    "description": "Love frequency and DNA repair"
+  },
+  "3": {
+    "name": "639Hz",
+    "description": "Harmonious relationships"
+  },
+  "4": {
+    "name": "741Hz",
+    "description": "Awakening intuition and expression"
+  },
+  "5": {
+    "name": "852Hz",
+    "description": "Returning to spiritual order"
+  },
+  "6": {
+    "name": "963Hz",
+    "description": "Connection to universal consciousness"
+  },
+  "7": {
+    "name": "174Hz",
+    "description": "Natural anesthetic and pain relief"
+  }
+}
+```
+
+### Key path: soundTherapy.binauralBeats
+**English value to translate:**
+```json
+{
+  "0": {
+    "name": "None",
+    "description": "Pure frequency"
+  },
+  "1": {
+    "name": "Delta 2Hz",
+    "description": "Deep sleep"
+  },
+  "2": {
+    "name": "Theta 4Hz",
+    "description": "Deep meditation"
+  },
+  "3": {
+    "name": "Alpha 8Hz",
+    "description": "Relaxed focus"
+  },
+  "4": {
+    "name": "Beta 15Hz",
+    "description": "Alert awareness"
+  }
+}
+```
+
+### Key path: soundTherapy.modulation
+**English value to translate:**
+```json
+{
+  "0": {
+    "name": "Off",
+    "description": "No modulation"
+  },
+  "1": {
+    "name": "Very Subtle",
+    "description": "Barely perceptible"
+  },
+  "2": {
+    "name": "Gentle",
+    "description": "Soft breathing effect"
+  },
+  "3": {
+    "name": "Moderate",
+    "description": "Noticeable waves"
+  },
+  "4": {
+    "name": "Strong",
+    "description": "Deep pulsing"
+  }
+}
+```
+
+### Key path: soundTherapy.science
+**English value to translate:**
+```json
+{
+  "title": "The Science Behind Sound Therapy",
+  "description": "<a href=\"https://pubmed.ncbi.nlm.nih.gov/16115248/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">Binaural beats</a> at theta frequencies reduce preoperative anxiety by 20% in randomized trials. A pilot on college students found different beat frequencies cut autonomic stress markers by 15-25%.",
+  "research": {
+    "clinical": {
+      "title": "Clinical Applications",
+      "description": "In bronchoscopy patients, <a href=\"https://pubmed.ncbi.nlm.nih.gov/35713444/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">audio exposure lowered anxiety scores</a> by 18 points. Meta-reviews show beats decrease pain perception and anxiety with a 0.35 effect size."
+    },
+    "frequency": {
+      "title": "Frequency Effects",
+      "description": "Daily use in diaries tracked a <a href=\"https://pubmed.ncbi.nlm.nih.gov/11191043/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">10% anxiety drop over weeks</a>. A pilot on college students found different beat frequencies cut autonomic stress markers by 15-25%."
+    },
+    "combined": {
+      "title": "Combined Benefits",
+      "description": "Combined with music, it matches standalone therapy in symptom relief, <a href=\"https://pubmed.ncbi.nlm.nih.gov/38723376/\" target=\"_blank\" rel=\"nofollow\" class=\"text-purple-600 underline hover:text-purple-800\">improving by 12%</a>. Meta-reviews show beats decrease pain perception and anxiety with a 0.35 effect size."
+    }
+  }
+}
+```
+
+### Key path: soundTherapy.howItWorks
+**English value to translate:**
+```json
+{
+  "title": "How Sound Therapy Works",
+  "description": "Sound therapy uses specific frequencies and binaural beats to synchronize brainwaves and promote relaxation. Different frequencies target different states of consciousness, from deep meditation to alert focus.",
+  "frequencies": {
+    "title": "Therapeutic Frequencies",
+    "description": "Solfeggio frequencies have been used for centuries in meditation and healing practices. Each frequency is believed to resonate with different aspects of physical and emotional well-being."
+  },
+  "binaural": {
+    "title": "Binaural Beats",
+    "description": "When two slightly different frequencies are played in each ear, your brain creates a third frequency - the binaural beat. This can guide your brainwaves into specific states like relaxation or focus."
+  }
+}
+```
+
+### Key path: soundTherapy.whenToPractice
+**English value to translate:**
+```json
+{
+  "title": "When to use",
+  "items": {
+    "0": "During meditation or deep relaxation sessions",
+    "1": "When you need to reduce anxiety before medical procedures",
+    "2": "For pain management and stress relief",
+    "3": "To improve focus and concentration",
+    "4": "Before sleep for better rest quality"
+  }
+}
+```
+
+### Key path: soundTherapy.whatYoullNotice
+**English value to translate:**
+```json
+{
+  "title": "What you'll notice",
+  "items": {
+    "0": "Gradual synchronization of breathing with sound waves",
+    "1": "Deeper states of relaxation and calm",
+    "2": "Reduced physical tension and mental chatter",
+    "3": "Enhanced focus or meditative states",
+    "4": "Improved pain tolerance and stress resilience"
+  }
+}
+```
+
+### Key path: soundTherapy.tips
+**English value to translate:**
+```json
+{
+  "title": "Tips for best results",
+  "headphones": {
+    "title": "Use Headphones",
+    "description": "Stereo headphones are essential for experiencing binaural beats effectively."
+  },
+  "volume": {
+    "title": "Comfortable Volume",
+    "description": "Keep volume at a comfortable level - the therapy works through frequency, not loudness."
+  },
+  "consistency": {
+    "title": "Regular Practice",
+    "description": "Daily sessions of 10-20 minutes provide the most benefit for anxiety reduction."
+  }
+}
+```
+
+------------------------------------------------------------
+­ƒôä meta.json: Ô£à SYNCED
+­ƒôä navigation.json: Ô£à SYNCED
+­ƒôä pages.json: Ô£à SYNCED
+­ƒôä techniques.json: Ô£à SYNCED
+
+============================================================
+SUMMARY
+============================================================
+Total missing keys: 81
+Total extra keys: 0
+Total type mismatches: 0
+
+ÔÜá´©Å  Locale 'ar' needs updates to sync with 'en'.
+
+To sync this locale:
+1. Copy the AI instructions above for each file
+2. Provide them to an AI assistant with translation capabilities
+3. Ask the AI to translate and add missing keys while preserving the JSON structure
+4. Remove any extra keys that are no longer needed

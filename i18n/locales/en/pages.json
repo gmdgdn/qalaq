@@ -1,0 +1,162 @@
+{
+  "about": {
+    "title": "Understanding Anxiety",
+    "whatHappens": {
+      "title": "What Happens During Anxiety",
+      "description": "Your body activates the \"fight-or-flight\" response, increasing heart rate, speeding up breathing, and releasing stress hormones like adrenaline. This often triggers unnecessarily during everyday situations, leaving you feeling on edge."
+    },
+    "howHelp": {
+      "title": "How These Techniques Help",
+      "description": "These evidence-based techniques activate your parasympathetic nervous system, which naturally counteracts the stress response. Regular practice can reduce both the frequency and intensity of anxious feelings."
+    },
+    "tips": {
+      "title": "Tips for Best Results",
+      "items": [
+        "Find a quiet, comfortable space where you won't be interrupted",
+        "Start with shorter techniques (2-5 minutes) if you're feeling very anxious",
+        "Practice regularly, even when you're not anxious, to build your skills",
+        "Be patient with yourself - these techniques get easier with practice"
+      ]
+    }
+  },
+  "resources": {
+    "title": "Additional Resources",
+    "professional": {
+      "title": "When to Seek Professional Help",
+      "description": "If anxiety is significantly impacting your daily life, work, or relationships, consider reaching out to a mental health professional.",
+      "signs": [
+        "Anxiety attacks are frequent or severe",
+        "You're avoiding important activities",
+        "Physical symptoms persist",
+        "Sleep or appetite is significantly affected"
+      ]
+    },
+    "organizations": {
+      "title": "Mental Health Organizations",
+      "description": "Leading organizations providing evidence-based information and resources for anxiety and depression:",
+      "list": [
+        {
+          "name": "Anxiety & Depression Association of America (ADAA)",
+          "url": "https://adaa.org",
+          "description": "International nonprofit dedicated to prevention, treatment, and cure of anxiety, depression, and related disorders. Offers educational content, webinars, and therapist directory."
+        },
+        {
+          "name": "National Institute of Mental Health (NIMH)",
+          "url": "https://www.nimh.nih.gov/health/topics/anxiety-disorders",
+          "description": "Lead federal agency for mental health research providing authoritative, evidence-based information on anxiety disorders and treatments."
+        },
+        {
+          "name": "Mental Health America (MHA)",
+          "url": "https://www.mhanational.org/",
+          "description": "Community-based nonprofit offering free screening tools, practical resources, and guidance on mental health conversations."
+        },
+        {
+          "name": "American Psychological Association (APA)",
+          "url": "https://www.apa.org/topics/anxiety",
+          "description": "Leading scientific organization providing in-depth information on anxiety treatment, therapy options, and expert insights."
+        }
+      ]
+    }
+  },
+
+  "footer": {
+    "title": "Anxiety Aid Tools",
+    "description": "Free open source tools to help you find calm when you need it most.",
+    "disclaimer": "This site provides general anxiety information and is not a substitute for professional medical advice, diagnosis, or treatment. Always consult with a healthcare provider for persistent anxiety.",
+    "contribute": {
+      "title": "Contribute",
+      "github": "GitHub",
+      "discussions": "Discussions"
+    }
+  },
+
+  "panic": {
+    "title": "Panic Mode",
+    "subtitle": "You're safe. Let's get through this together.",
+    "actions": {
+      "startBreathing": "Start Guided Breathing",
+      "callEmergency": "Call Emergency Contact",
+      "setContact": "Set Emergency Contact",
+      "imOk": "I'm Feeling Better"
+    },
+    "grounding": {
+      "title": "Quick Grounding",
+      "instruction": "Name these things around you:",
+      "five": "things you can see",
+      "four": "things you can touch",
+      "three": "things you can hear",
+      "two": "things you can smell",
+      "one": "thing you can taste"
+    },
+    "reassurance": {
+      "title": "Remember",
+      "safe": "You are safe right now",
+      "temporary": "This feeling is temporary and will pass",
+      "control": "You have control and can get through this"
+    },
+    "contactDialog": {
+      "title": "Set Emergency Contact",
+      "placeholder": "Phone number",
+      "cancel": "Cancel",
+      "save": "Save"
+    },
+    "okConfirmation": "Great! Remember to practice these techniques regularly."
+  },
+
+  "journal": {
+    "title": "Thought Journal",
+    "subtitle": "Label and reframe anxious thoughts",
+    "newEntry": {
+      "title": "New Entry",
+      "thoughtLabel": "What's the anxious thought?",
+      "thoughtPlaceholder": "Write down the thought that's bothering you...",
+      "patternLabel": "What pattern does this follow?",
+      "reframeLabel": "How can you reframe this thought?",
+      "reframePlaceholder": "Write a more balanced perspective...",
+      "save": "Save Entry"
+    },
+    "patterns": {
+      "catastrophizing": {
+        "name": "Catastrophizing",
+        "description": "Expecting the worst possible outcome"
+      },
+      "mindReading": {
+        "name": "Mind Reading",
+        "description": "Assuming you know what others think"
+      },
+      "allOrNothing": {
+        "name": "All-or-Nothing",
+        "description": "Seeing things in black and white"
+      }
+    },
+    "entries": {
+      "title": "Your Entries",
+      "export": "Export",
+      "empty": "No entries yet. Start by writing down an anxious thought.",
+      "thought": "Thought",
+      "reframe": "Reframe",
+      "delete": "Delete entry",
+      "confirmDelete": "Are you sure you want to delete this entry?"
+    },
+    "education": {
+      "title": "Why This Works",
+      "description": "Cognitive restructuring helps you identify and challenge unhelpful thought patterns.",
+      "benefits": [
+        "Reduces emotional intensity of anxious thoughts",
+        "Builds awareness of thinking patterns",
+        "Develops more balanced perspectives"
+      ]
+    }
+  },
+
+  "blog": {
+    "title": "Articles & Resources",
+    "subtitle": "Evidence-based information and practical guides for managing anxiety",
+    "featured": "Featured Articles",
+    "allArticles": "All Articles",
+    "noArticles": "No articles yet. Check back soon!",
+    "minRead": "min read",
+    "backToArticles": "Back to Articles",
+    "relatedArticles": "Related Articles"
+  }
+}

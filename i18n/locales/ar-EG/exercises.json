@@ -1,0 +1,246 @@
+{
+  "breathing": {
+    "benefits": {
+      "calm": {
+        "title": "هدوء",
+        "description": "يخفض دقات القلب وضغط الدم"
+      },
+      "focus": {
+        "title": "تركيز",
+        "description": "أكسجين أكثر للمخ لتفكير أوضح"
+      },
+      "relax": {
+        "title": "استرخاء",
+        "description": "يفعل استجابة الاسترخاء الطبيعية"
+      }
+    },
+    "session": {
+      "title": "جلسة التنفس",
+      "subtitle": "إيقاع مهدئ 4:6",
+      "elapsed": "الوقت اللي فات",
+      "inhaling": "شهيق",
+      "exhaling": "زفير",
+      "breatheIn": "خذ نفس",
+      "breatheOut": "طلّع نفس",
+      "fourSeconds": "4 ثواني",
+      "sixSeconds": "6 ثواني",
+      "sessionProgress": "تقدم الجلسة",
+      "sessionProgressAriaLabel": "تقدم الجلسة: {current} من {total} دورات تنفس مكتملة",
+      "currentBreath": "النفس الحالي",
+      "breathProgressAriaLabel": "تقدم النفس الحالي: {progress}% مكتمل",
+      "breaths": "أنفاس"
+    },
+    "buttons": {
+      "begin": "ابدأ التمرين",
+      "beginAriaLabel": "ابدأ جلسة تمرين التنفس",
+      "stop": "وقّف",
+      "stopAriaLabel": "وقّف تمرين التنفس الحالي",
+      "practiceAgain": "تمرّن مرة ثانية",
+      "practiceAgainAriaLabel": "ابدأ جلسة تمرين تنفس جديدة"
+    },
+    "completion": {
+      "title": "كفو!",
+      "description": "أنت كمّلت {count} دورة تنفس في {time}. جهازك العصبي اللاودي انشط، مما يعزز الاسترخاء.",
+      "benefits": {
+        "heartRate": "دقات قلبك هدأت",
+        "mind": "بالك راق",
+        "breathing": "تنفسك انتظم"
+      }
+    }
+  },
+  "grounding": {
+    "exercise": {
+      "title": "تمرين الواقع 5-4-3-2-1",
+      "beginExercise": "ابدأ التمرين",
+      "practiceAgain": "تمرّن مرة ثانية",
+      "ofSteps": "من 5 خطوات",
+      "itemsFound": "أشياء لقيتها",
+      "found": "لقيت",
+      "greatAwareness": "وعي ممتاز!",
+      "keepExploring": "كمّل استكشاف...",
+      "back": "رجوع",
+      "next": "التالي",
+      "complete": "اكتمل",
+      "youAreGrounded": "أنت رجعت للواقع",
+      "groundedDescription": "لما شغّلت حواسك الخمس، قدرت تثبّت نفسك في اللحظة الحالية بنجاح.",
+      "benefits": {
+        "immediateStability": {
+          "title": "استقرار فوري",
+          "description": "تواصل مع بيئتك واحس بالثبات"
+        },
+        "mentalClarity": {
+          "title": "وضوح ذهني",
+          "description": "قاطع الأفكار السريعة واستعيد تركيزك"
+        },
+        "calmPresence": {
+          "title": "حضور هادئ",
+          "description": "احس أكثر بالحضور والسيطرة"
+        }
+      }
+    }
+  },
+  "guidedBreathing": {
+    "interface": {
+      "begin": "ابدأ",
+      "elapsed": "الوقت اللي فات",
+      "sessionProgress": "تقدم الجلسة",
+      "currentPhase": "المرحلة الحالية",
+      "beginExercise": "ابدأ التمرين",
+      "resume": "استمر",
+      "pause": "وقف مؤقت",
+      "stop": "وقّف",
+      "exerciseComplete": "التمرين كمل",
+      "excellentWork": "كفو! أنت كمّلت {completedCycles} دورات من {techniqueName} في {totalTime}.",
+      "breathingOptimized": "التنفس منظم",
+      "mindCentered": "العقل متمركز",
+      "ready": "جاهز",
+      "breatheIn": "خذ نفس",
+      "breatheOut": "طلّع نفس",
+      "hold": "احبس",
+      "seconds": "ثواني",
+      "cycles": "دورات",
+      "pattern": "نمط"
+    },
+    "techniques": {
+      "boxBreathing": {
+        "name": "التنفس المربع",
+        "description": "توقيت متساوي لتركيز هادي",
+        "timing": "4-4-4-4",
+        "bestFor": "التركيز والانتباه"
+      },
+      "calming": {
+        "name": "تقنية 4-7-8",
+        "description": "حبس مطول لاسترخاء عميق",
+        "timing": "4-7-8",
+        "bestFor": "الاسترخاء العميق والنوم"
+      },
+      "energizing": {
+        "name": "التنفس المنشط 4-4-6",
+        "description": "نمط متوازن لليقظة",
+        "timing": "4-4-6",
+        "bestFor": "الطاقة والوضوح الذهني"
+      },
+      "quickReset": {
+        "name": "إعادة ضبط سريعة",
+        "description": "تقنية سريعة لراحة فورية",
+        "timing": "3-3-3",
+        "bestFor": "تخفيف التوتر السريع"
+      }
+    }
+  },
+  "progressiveMuscleRelaxation": {
+    "interface": {
+      "title": "الاسترخاء العضلي التدريجي",
+      "subtitle": "شد واسترخاء منظم",
+      "beginExercise": "ابدأ التمرين",
+      "start": "ابدأ",
+      "skip": "تخطى",
+      "stop": "وقّف",
+      "pause": "وقف مؤقت",
+      "resume": "استمر",
+      "back": "رجوع",
+      "next": "التالي",
+      "complete": "اكتمل",
+      "ofGroups": "من {count} مجموعات",
+      "sessionProgress": "تقدم الجلسة",
+      "prepare": "استعد للبدء",
+      "tenseFor10": "شد لمدة 10 ثواني",
+      "releaseFor10": "ارخي لمدة 10 ثواني",
+      "tense": "شد",
+      "relax": "ارخي",
+      "tensionSteps": "خطوات الشد:",
+      "relaxationSteps": "خطوات الاسترخاء:"
+    },
+    "muscleGroups": {
+      "rightHand": {
+        "name": "اليد والساعد اليمين",
+        "shortName": "يد يمين",
+        "tensionCue": ["سو قبضة قوية", "اضغط بقوة", "حس بالشد في أصابعك وساعدك"],
+        "relaxationCue": ["افتح يدك", "خلها ترتخي بالكامل", "حس بأصابعك مقوسة ومسترخية بشكل طبيعي"]
+      },
+      "leftHand": {
+        "name": "اليد والساعد اليسار",
+        "shortName": "يد يسار",
+        "tensionCue": ["سو قبضة قوية", "اضغط بقوة", "حس بالشد في أصابعك وساعدك"],
+        "relaxationCue": ["افتح يدك", "خلها ترتخي بالكامل", "لاحظ الشعور الدافئ والثقيل"]
+      }
+    }
+  },
+  "peacefulVisualization": {
+    "interface": {
+      "beginExercise": "ابدأ {sceneName}",
+      "skip": "تخطى",
+      "changeScene": "غير المشهد",
+      "stop": "وقّف",
+      "visitAnotherPlace": "زور مكان ثاني",
+      "peacefulMoments": "لحظات هادئة",
+      "immersiveJourney": "رحلة تصور غامرة",
+      "closeEyesAndBreathe": "سكر عيونك وخذ نفس"
+    },
+    "scenes": {
+      "mountainPeakSunrise": {
+        "name": "شروق الشمس على قمة جبل",
+        "description": "تخيل إنك واقف فوق قمة جبل، وتشوف شروق الشمس فوق قمم مالها نهاية",
+        "soundscape": "هوا الجبل",
+        "atmosphere": "هوا بارد ومنعش"
+      },
+      "tranquilForestGrove": {
+        "name": "بستان غابة هادي",
+        "description": "في مكان بالغابة تدخله الشمس ومحاط بأشجار قديمة وهادية",
+        "soundscape": "صوت العصافير وورق الشجر",
+        "atmosphere": "نور الشمس بين الشجر"
+      }
+    }
+  },
+  "thoughtLabeling": {
+    "interface": {
+      "title": "تسمية الأفكار",
+      "subtitle": "لاحظ وصنف أفكارك",
+      "beginExercise": "ابدأ التمرين",
+      "thoughtsLabeled": "أفكار تم تسميتها",
+      "labelingActiveThought": "تسمية فكرة نشطة",
+      "readyForNextThought": "جاهز للفكرة التالية",
+      "elapsed": "الوقت اللي فات",
+      "yourLabeledThoughts": "أفكارك المسماة",
+      "whatsOnYourMind": "ايش في بالك؟",
+      "labelThisThought": "سمّ هذه الفكرة",
+      "chooseLabelsThatDescribe": "اختر التسميات اللي توصف هذه الفكرة بشكل أفضل:",
+      "writeAnxiousThought": "اكتب فكرة قلق عندك الحين:",
+      "examplePlaceholder": "مثال: 'أنا قلقان أني بأفشل في العرض التقديمي بكره...'",
+      "labelThisThoughtButton": "سمّ هذه الفكرة",
+      "yourThought": "فكرتك:",
+      "cancel": "إلغاء",
+      "continue": "استمر",
+      "practiceAgain": "تمرّن مرة ثانية"
+    },
+    "labels": {
+      "worry": {
+        "name": "قلق",
+        "description": "مخاوف حول أحداث أو نتائج مستقبلية"
+      },
+      "catastrophic": {
+        "name": "كارثي",
+        "description": "تخيل أسوأ السيناريوهات"
+      },
+      "selfDoubt": {
+        "name": "شك بالنفس",
+        "description": "التشكيك في قدراتك أو قيمتك"
+      }
+    }
+  },
+  "stressReliefBubbles": {
+    "resetButton": "إعادة ضبط الفقاعات"
+  },
+  "soundTherapy": {
+    "title": "العلاج بالصوت والترددات العلاجية",
+    "description": "جرّب الترددات العلاجية والنبضات الصوتية الثنائية لتعزيز الاسترخاء العميق، وتقليل القلق، وتحسين التركيز من خلال العلاج الصوتي المدعوم علميًا.",
+    "interface": {
+      "frequency": "التردد",
+      "binauralBeats": "النبضات الثنائية",
+      "modulation": "التعديل",
+      "volume": "الصوت",
+      "startSession": "ابدأ جلسة العلاج بالصوت",
+      "stopSession": "وقف الجلسة"
+    }
+  }
+}

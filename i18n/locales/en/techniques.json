@@ -1,0 +1,58 @@
+{
+  "techniques": {
+    "breathing": {
+      "name": "2-Minute Breathing",
+      "short_description": "Simple breathing exercise that calm your nervous system and reduce anxiety in just minutes",
+      "description": "When anxiety strikes, your breathing becomes shallow and rapid. This technique teaches you simple breathing patterns that activate your body's natural relaxation response.",
+      "duration": "2-3 min"
+    },
+    "grounding": {
+      "name": "5-4-3-2-1 Grounding",
+      "short_description": "A sensory technique that pulls you out of anxious thoughts by focusing on what's around you right now",
+      "description": "Grounding technique uses your five senses to anchor you in the present moment. When noticing 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, and 1 you can taste interrupts the cycle of anxious thoughts and reconnects you with your immediate environment.",
+      "duration": "3-5 min"
+    },
+    "guidedBreathing": {
+      "name": "Guided Breathing",
+      "short_description": "Step-by-step breathing patterns to slow your heart rate and ease tension",
+      "description": "Follow structured breathing exercises designed to regulate your autonomic nervous system. These visual guides help you maintain proper timing and rhythm, making it easier to achieve the deep relaxation state that comes from controlled breathing practice.",
+      "duration": "5-10 min"
+    },
+    "progressiveMuscleRelaxation": {
+      "name": "Progressive Muscle Relaxation",
+      "short_description": "Release physical tension by systematically tightening and relaxing muscle groups throughout your body",
+      "description": "Anxiety often creates physical tension that you might not even notice. This technique teaches you to systematically tense and then release different muscle groups, helping you become aware of physical stress and learn to let it go. The contrast between tension and relaxation helps your body reach a deeper state of calm.",
+      "duration": "8-12 min"
+    },
+    "peacefulVisualization": {
+      "name": "Peaceful Visualization",
+      "short_description": "Guided mental imagery that transports you to calming environments to reduce stress and worry",
+      "description": "Your mind has the power to create vivid, calming experiences through visualization. This technique guides you through peaceful scenarios and serene environments, helping your brain shift away from anxious thoughts and into a state of tranquility. Regular practice can help you access this calm state more easily when you need it.",
+      "duration": "10-12 min"
+    },
+    "thoughtLabeling": {
+      "name": "Thought Labeling",
+      "short_description": "A mindfulness technique that helps you recognize anxious thoughts as temporary mental events, not facts",
+      "description": "Anxious thoughts can feel overwhelming when you treat them as absolute truths. This mindfulness practice teaches you to observe your thoughts with curiosity rather than judgment. Learning to label thoughts as 'thinking,' 'worrying,' or 'planning' creates distance between yourself and your anxious mind, reducing their emotional impact.",
+      "duration": "5-15 min"
+    },
+    "stressReliefBubbles": {
+      "name": "Stress Relief Bubbles",
+      "short_description": "Interactive bubble-popping activity that redirects anxious energy into playful, repetitive motion",
+      "description": "Sometimes the best way to deal with anxiety is through gentle distraction and play. This simple interactive activity helps redirect nervous energy while giving your mind a break from anxious thoughts.",
+      "duration": "2-5 min"
+    },
+    "soundTherapy": {
+      "name": "Sound Therapy",
+      "short_description": "Healing frequencies that promote relaxation and mental clarity",
+      "description": "Specific sound frequencies have been shown to influence brainwave patterns and promote relaxation. These carefully selected healing frequencies help quiet mental chatter and guide your brain into more peaceful states. Use this therapy to create a calming environment that supports deep relaxation and stress relief.",
+      "duration": "5-30 min"
+    },
+    "stressBall": {
+      "name": "Stress Ball",
+      "short_description": "Interactive stress ball to squeeze away tension and redirect anxious energy through tactile engagement",
+      "description": "Sometimes physical tension needs a physical release. This virtual stress ball provides a satisfying tactile experience that helps channel nervous energy and anxiety into purposeful squeezing motions. The repetitive action helps calm your mind while giving your body a way to release built-up stress and tension.",
+      "duration": "1-5 min"
+    }
+  }
+}
