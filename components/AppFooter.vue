@@ -10,7 +10,7 @@ const switchLocalePath = useSwitchLocalePath()
       <div class="footer-main">
         <div class="footer-brand">
           <div class="flex items-center justify-center gap-3 mb-3">
-            <img src="/2l2 icon.png" alt="2L2 Logo" class="w-8 h-8 object-contain" />
+            <img src="/2l2-icon.png" alt="2L2 Logo" class="w-8 h-8 object-contain" />
             <h3 class="brand-title mb-0">2L2 - قلق</h3>
           </div>
           <p class="brand-description">{{ $t('footer.description') }}</p>

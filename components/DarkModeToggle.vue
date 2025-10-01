@@ -15,11 +15,18 @@
 <script setup>
 const colorMode = useColorMode()
 
-const isDark = computed(() => colorMode.preference === 'dark')
+const isDark = computed(() => colorMode.value === 'dark')
 
 const toggleDarkMode = () => {
   colorMode.preference = isDark.value ? 'light' : 'dark'
 }
+
+// Ensure color mode is initialized
+onMounted(() => {
+  if (!colorMode.preference) {
+    colorMode.preference = 'dark'
+  }
+})
 </script>
 
 <style scoped>

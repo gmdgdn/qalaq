@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/2l2 icon.png" alt="2L2 Logo" width="200" height="200" />
+<img src="public/2l2-icon.png" alt="2L2 Logo" width="200" height="200" />
 
 # 2L2 - قلق
 ## Anxiety Relief Tools

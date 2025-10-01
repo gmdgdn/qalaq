@@ -10,7 +10,7 @@
     <div class="header-container">
       <NuxtLink :to="localePath('/')" class="logo-section">
         <div class="logo-icon">
-          <img src="/2l2 icon.png" alt="2L2 Logo" class="w-10 h-10 object-contain" />
+          <img src="/2l2-icon.png" alt="2L2 Logo" class="w-10 h-10 object-contain" />
         </div>
         <div class="logo-text">
           <p class="logo-title">2L2 - قلق</p>
