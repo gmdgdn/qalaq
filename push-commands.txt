@@ -1,0 +1,16 @@
+# Replace YOUR_USERNAME with your GitHub username
+# Replace YOUR_REPO_NAME with your repository name (e.g., 2l2-anxiety)
+
+# Step 1: Add remote
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+# Step 2: Rename branch to main
+git branch -M main
+
+# Step 3: Push to GitHub
+git push -u origin main
+
+# Example (replace with your actual info):
+# git remote add origin https://github.com/5ormmm/2l2-anxiety.git
+# git branch -M main
+# git push -u origin main

@@ -36,28 +36,30 @@ const formatDate = (dateString: string) => {
 }
 
 const siteUrl = 'https://anxietyaidtools.com'
-const ogImageUrl = article.value.coverImage 
+const ogImageUrl = article.value?.coverImage 
   ? (article.value.coverImage.startsWith('http') ? article.value.coverImage : `${siteUrl}${article.value.coverImage}`)
   : `${siteUrl}/anxiety-og.webp`
 
-useSeoMeta({
-  title: article.value.title,
-  description: article.value.summary,
-  ogTitle: article.value.title,
-  ogDescription: article.value.summary,
-  ogImage: ogImageUrl,
-  ogImageWidth: '1200',
-  ogImageHeight: '630',
-  ogType: 'article',
-  ogUrl: `${siteUrl}${article.value._path}`,
-  articlePublishedTime: article.value.date,
-  articleAuthor: article.value.author,
-  articleTag: article.value.tags,
-  twitterCard: 'summary_large_image',
-  twitterTitle: article.value.title,
-  twitterDescription: article.value.summary,
-  twitterImage: ogImageUrl,
-})
+if (article.value) {
+  useSeoMeta({
+    title: article.value.title,
+    description: article.value.summary,
+    ogTitle: article.value.title,
+    ogDescription: article.value.summary,
+    ogImage: ogImageUrl,
+    ogImageWidth: '1200',
+    ogImageHeight: '630',
+    ogType: 'article',
+    ogUrl: `${siteUrl}${article.value._path}`,
+    articlePublishedTime: article.value.date,
+    articleAuthor: article.value.author,
+    articleTag: article.value.tags,
+    twitterCard: 'summary_large_image',
+    twitterTitle: article.value.title,
+    twitterDescription: article.value.summary,
+    twitterImage: ogImageUrl,
+  })
+}
 </script>
 
 <template>
@@ -76,7 +78,7 @@ useSeoMeta({
         </nav>
 
         <!-- Header -->
-        <header class="mb-8">
+        <header v-if="article" class="mb-8">
           <div class="flex flex-wrap gap-2 mb-4">
             <span
               v-for="tag in article.tags"
@@ -101,7 +103,7 @@ useSeoMeta({
         </header>
 
         <!-- Cover Image -->
-        <div v-if="article.coverImage" class="mb-8 rounded-2xl overflow-hidden bg-gray-200 dark:bg-slate-700">
+        <div v-if="article?.coverImage" class="mb-8 rounded-2xl overflow-hidden bg-gray-200 dark:bg-slate-700">
           <NuxtImg
             :src="article.coverImage"
             :alt="article.title"
@@ -111,7 +113,7 @@ useSeoMeta({
         </div>
 
         <!-- Content -->
-        <div class="prose prose-lg dark:prose-invert max-w-none mb-12
+        <div v-if="article" class="prose prose-lg dark:prose-invert max-w-none mb-12
                     prose-headings:font-bold prose-headings:text-gray-900 dark:prose-headings:text-white
                     prose-h2:text-3xl prose-h2:mt-12 prose-h2:mb-4
                     prose-h3:text-2xl prose-h3:mt-8 prose-h3:mb-3
