@@ -1,6 +1,6 @@
 <template>
   <!-- Floating Action Button -->
-  <div class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50" :style="{ marginBottom: 'env(safe-area-inset-bottom)' }">
+  <div class="fixed bottom-6 right-6 z-50" :style="{ marginBottom: 'env(safe-area-inset-bottom)' }">
     <!-- Expanded Menu -->
     <Transition
       enter-active-class="transition-all duration-300 ease-out"

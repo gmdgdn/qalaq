@@ -247,29 +247,27 @@ onMounted(() => {
 }
 
 /* Dark mode support */
-@media (prefers-color-scheme: dark) {
-  .dropdown-menu {
-    background: #1f2937;
-    border-color: rgba(255, 255, 255, 0.1);
-  }
-  
-  .dropdown-header {
-    background: #111827;
-    color: #9ca3af;
-    border-bottom-color: rgba(255, 255, 255, 0.1);
-  }
-  
-  .language-item {
-    color: #e5e7eb;
-  }
-  
-  .language-item:hover {
-    background: rgba(255, 255, 255, 0.05);
-  }
-  
-  .language-item.active {
-    background: rgba(37, 99, 235, 0.2);
-    color: #60a5fa;
-  }
+.dark .dropdown-menu {
+  background: #1f2937;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark .dropdown-header {
+  background: #111827;
+  color: #9ca3af;
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark .language-item {
+  color: #e5e7eb;
+}
+
+.dark .language-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.dark .language-item.active {
+  background: rgba(37, 99, 235, 0.2);
+  color: #60a5fa;
 }
 </style>
