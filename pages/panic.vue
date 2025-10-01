@@ -155,7 +155,7 @@ useSocialMeta({
   title: t('meta.panic.title'),
   description: t('meta.panic.description'),
   type: 'website',
-  url: 'https://anxietyaidtools.com/panic'
+  url: 'https://2l2.gmd.gdn/panic'
 })
 
 // Emergency contact management

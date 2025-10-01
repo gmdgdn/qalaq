@@ -182,7 +182,7 @@ useSocialMeta({
   title: t('meta.journal.title'),
   description: t('meta.journal.description'),
   type: 'website',
-  url: 'https://anxietyaidtools.com/journal'
+  url: 'https://2l2.gmd.gdn/journal'
 })
 
 interface JournalEntry {

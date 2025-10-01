@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="public/aat.svg" alt="Anxiety Aid Tools Logo" width="200" height="200" />
+<img src="public/2l2 icon.png" alt="2L2 Logo" width="200" height="200" />
 
-# Anxiety Aid Tools
+# 2L2 - قلق
+## Anxiety Relief Tools
 
 **Evidence-based techniques to find calm when you need it most**
 
 [![License: GPL](https://img.shields.io/badge/License-GPL-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Multilingual Support](https://img.shields.io/badge/Languages-4-blue?logo=google-translate)](https://github.com/alvinunreal/anxiety-aid-tools)
-[![GitHub Stars](https://img.shields.io/github/stars/alvinunreal/anxiety-aid-tools?style=social)](https://github.com/alvinunreal/anxiety-aid-tools/stargazers)
+[![Multilingual Support](https://img.shields.io/badge/Languages-6-blue?logo=google-translate)](https://github.com/gmdgdn/qalaq)
+[![PWA Ready](https://img.shields.io/badge/PWA-Ready-success)](https://2l2.gmd.gdn)
+[![GitHub Stars](https://img.shields.io/github/stars/gmdgdn/qalaq?style=social)](https://github.com/gmdgdn/qalaq/stargazers)
 
-[**Website**](https://anxietyaidtools.com/) · [**Contribute**](#contributing) · [**Star Us**](https://github.com/alvinunreal/anxiety-aid-tools)
+[**Website**](https://2l2.gmd.gdn) · [**Contribute**](#contributing) · [**Star Us**](https://github.com/gmdgdn/qalaq)
 
 *Transform anxious moments into opportunities for calm with scientifically-backed breathing exercises, grounding techniques, and mindfulness tools.*
 
@@ -87,6 +89,21 @@ A collection of anxiety management techniques built around four core principles.
 
 ---
 
+## 🌍 **Multilingual Support**
+
+Available in **6 languages** to make anxiety relief accessible globally:
+
+- **🇸🇦 Arabic (Standard)** - العربية الفصحى
+- **🇸🇦 Saudi Arabic** - العربية السعودية  
+- **🇪🇬 Egyptian Arabic** - المصرية
+- **🇸🇾 Levantine Arabic** - الشامية
+- **🇲🇦 Moroccan Arabic** - الدارجة
+- **🇬🇧 English**
+
+All content, techniques, and UI elements are fully translated with RTL (Right-to-Left) support for Arabic languages.
+
+---
+
 ## **Quick Start**
 
 ### **For Users**
@@ -94,19 +111,19 @@ A collection of anxiety management techniques built around four core principles.
 #### Local
 ```bash
 # Visit the live demo
-https://anxietyaidtools.com/
+https://2l2.gmd.gdn
 
 # Or run locally
-git clone https://github.com/alvinunreal/anxiety-aid-tools.git
-cd anxiety-aid-tools
-npm install
-npm run dev
+git clone https://github.com/gmdgdn/qalaq.git
+cd qalaq
+pnpm install
+pnpm dev
 ```
 
 ### **For Contributors**
 ```bash
 # Fork the repository
-gh repo fork alvinunreal/anxiety-aid-tools
+gh repo fork gmdgdn/qalaq
 
 # Make your improvements
 git checkout -b feature/your-improvement
@@ -192,7 +209,9 @@ GPL License - feel free to use, modify, and distribute. Mental health tools shou
 
 **If this project helped you, consider starring it to help others discover these techniques.**
 
-[**Star on GitHub**](https://github.com/alvinunreal/anxiety-aid-tools) • [**Report Issues**](https://github.com/alvinunreal/anxiety-aid-tools/issues) • [**Join Discussions**](https://github.com/alvinunreal/anxiety-aid-tools/discussions)
+[**Star on GitHub**](https://github.com/gmdgdn/qalaq) • [**Report Issues**](https://github.com/gmdgdn/qalaq/issues) • [**Join Discussions**](https://github.com/gmdgdn/qalaq/discussions)
+
+**Created by [@5ormmm](https://x.com/5ormmm)**
 
 *Remember: You're stronger than your anxiety, and you're not alone in this journey.*
 

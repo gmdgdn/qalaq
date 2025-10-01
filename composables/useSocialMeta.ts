@@ -8,7 +8,7 @@ export const useSocialMeta = (options: {
   publishedTime?: string
   tags?: string[]
 }) => {
-  const siteUrl = 'https://anxietyaidtools.com'
+  const siteUrl = 'https://2l2.gmd.gdn'
   const defaultImage = `${siteUrl}/anxiety-og.webp`
   
   const ogImage = options.image 

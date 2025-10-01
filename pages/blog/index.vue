@@ -28,7 +28,7 @@ const formatDate = (dateString: string) => {
   })
 }
 
-const siteUrl = 'https://anxietyaidtools.com'
+const siteUrl = 'https://2l2.gmd.gdn'
 
 useSeoMeta({
   title: () => t('meta.blog.title'),

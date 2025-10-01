@@ -14,7 +14,7 @@ export default defineNuxtConfig({
   },
   runtimeConfig: {
     public: {
-      baseUrl: process.env.VITE_BASE_URL || 'https://anxietyaidtools.com'
+      baseUrl: process.env.VITE_BASE_URL || 'https://2l2.gmd.gdn'
     }
   },
 
@@ -143,7 +143,7 @@ export default defineNuxtConfig({
   },
 
   site: {
-    url: 'https://anxietyaidtools.com',
+    url: 'https://2l2.gmd.gdn',
     name: '2L2 - قلق',
   },
 
@@ -170,7 +170,7 @@ export default defineNuxtConfig({
   },
 
   i18n: {
-    baseUrl: 'https://anxietyaidtools.com',
+    baseUrl: 'https://2l2.gmd.gdn',
     compilation: {
       strictMessage: false,
     },

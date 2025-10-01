@@ -35,7 +35,7 @@ const formatDate = (dateString: string) => {
   })
 }
 
-const siteUrl = 'https://anxietyaidtools.com'
+const siteUrl = 'https://2l2.gmd.gdn'
 const ogImageUrl = article.value?.coverImage 
   ? (article.value.coverImage.startsWith('http') ? article.value.coverImage : `${siteUrl}${article.value.coverImage}`)
   : `${siteUrl}/anxiety-og.webp`
