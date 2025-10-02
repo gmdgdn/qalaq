@@ -220,6 +220,7 @@ const closeMobileMenu = () => {
   background: white;
   border-bottom: 1px solid rgba(0, 0, 0, 0.06);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  z-index: 100;
 }
 
 .mobile-nav {
@@ -254,6 +255,8 @@ const closeMobileMenu = () => {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  position: relative;
+  z-index: 110;
 }
 
 .dark .mobile-controls-wrapper {

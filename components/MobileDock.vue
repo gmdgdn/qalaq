@@ -69,7 +69,7 @@
       @click="toggleMenu"
       class="fab-button"
       :class="{ 'fab-expanded': isExpanded }"
-      :aria-label="isExpanded ? 'Close menu' : 'Open quick tools menu'"
+      :aria-label="isExpanded ? 'Close menu' : 'Open quick help menu'"
       :aria-expanded="isExpanded"
     >
       <Transition
@@ -83,9 +83,9 @@
       >
         <Icon 
           v-if="!isExpanded" 
-          name="ph:plus-circle-fill" 
+          name="ph:lifebuoy-fill" 
           class="text-3xl"
-          key="plus"
+          key="help"
         />
         <Icon 
           v-else 
@@ -100,7 +100,6 @@
     <Transition
       enter-active-class="transition-opacity duration-200"
       enter-from-class="opacity-0"
-      enter-to-class="opacity-100"
       leave-active-class="transition-opacity duration-200"
       leave-from-class="opacity-100"
       leave-to-class="opacity-0"
