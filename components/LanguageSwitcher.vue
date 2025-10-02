@@ -91,7 +91,7 @@ onMounted(() => {
 <style scoped>
 .language-switcher {
   position: relative;
-  z-index: 50;
+  z-index: 150;
 }
 
 .language-button {
@@ -147,6 +147,7 @@ onMounted(() => {
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1), 0 2px 8px rgba(0, 0, 0, 0.06);
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.05);
+  z-index: 200;
 }
 
 [dir="rtl"] .dropdown-menu {
@@ -239,6 +240,7 @@ onMounted(() => {
     max-width: 100%;
     border-radius: 24px 24px 0 0;
     max-height: 70vh;
+    z-index: 9999;
   }
   
   .language-list {
